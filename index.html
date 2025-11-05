@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buttons using var()</title>
+  <style>
+    /* Define variables globally */
+    :root {
+      --primaryColor: #00b7ff;
+      --secondaryColor: #6c757d;
+    }
+
+    /* Style the container */
+    .container {
+      border: 2px solid black;
+      padding: 10px;
+      width: 500px;
+    }
+
+    /* Common button styles */
+    button {
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      margin-right: 5px;
+      cursor: pointer;
+    }
+
+    /* Use var() for background colors */
+    #primaryBtn {
+      background-color: var(--primaryColor);
+    }
+
+    #secondaryBtn {
+      background-color: var(--secondaryColor);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <button id="primaryBtn">Primary Button</button>
+    <button id="secondaryBtn">Secondary Button</button>
+  </div>
+</body>
+</html>
